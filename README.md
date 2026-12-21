@@ -11,6 +11,7 @@ This repository contains various Java coding problems and their solutions. The g
 - Arrays & Strings
 - Loops & Conditional Statements
 - Object-Oriented Programming (OOP)
+
 - Multithreading
 - File Handling
 - Swing (GUI Development)
